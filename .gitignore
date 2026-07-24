@@ -1,0 +1,10 @@
+# 1. Ignore everything by default
+*
+
+# 2. Allow Git to traverse subdirectories to find allowed files
+!*/
+
+# 3. Whitelist only the files you want to keep
+!*.py
+!*.md
+!.gitignore
